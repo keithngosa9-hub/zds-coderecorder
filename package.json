@@ -1,0 +1,68 @@
+{
+    "name": "zds-coderecorder",
+    "displayName": "ZDS CodeRecorder",
+    "description": "Safe automated code typing for coding videos and demonstrations.",
+    "version": "2.0.1",
+    "icon": "icon.png",
+    "publisher": "zambia-digital-solutions",
+    "engines": {
+        "vscode": "^1.90.0"
+    },
+    "categories": [
+        "Other"
+    ],
+    "main": "./extension.js",
+    "activationEvents": ["onStartupFinished"],
+    "contributes": {
+        "commands": [
+            {
+                "command": "zdsCodeRecorder.start",
+                "title": "ZDS CodeRecorder: Start Typing"
+            },
+            {
+                "command": "zdsCodeRecorder.pause",
+                "title": "ZDS CodeRecorder: Pause Typing"
+            },
+            {
+                "command": "zdsCodeRecorder.resume",
+                "title": "ZDS CodeRecorder: Resume Typing"
+            },
+            {
+                "command": "zdsCodeRecorder.stop",
+                "title": "ZDS CodeRecorder: Stop Typing"
+            }
+        ],
+        "configuration": {
+            "title": "ZDS CodeRecorder",
+            "properties": {
+                "zdsCodeRecorder.speed": {
+                    "type": "string",
+                    "enum": [
+                        "slow",
+                        "normal",
+                        "fast",
+                        "turbo"
+                    ],
+                    "default": "fast",
+                    "description": "Automated typing speed."
+                },
+                "zdsCodeRecorder.startDelay": {
+                    "type": "number",
+                    "default": 5,
+                    "minimum": 0,
+                    "maximum": 30,
+                    "description": "Countdown before typing begins."
+                }
+            }
+        }
+    },
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/keithngosa9-hub/zds-coderecorder.git"
+    },
+    "homepage": "https://github.com/keithngosa9-hub/zds-coderecorder#readme",
+    "bugs": {
+        "url": "https://github.com/keithngosa9-hub/zds-coderecorder/issues"
+    }
+}

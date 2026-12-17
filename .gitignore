@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Packaged extensions
+*.vsix
+
+# VS Code testing
+.vscode-test/
+.vscode-test-web/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+
+# Build and coverage
+dist/
+out/
+coverage/
